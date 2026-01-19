@@ -1,0 +1,516 @@
+[
+  {
+    "handle": "boxy-tee",
+    "title": "Boxy Tee",
+    "category": "Tops",
+    "department": "mens",
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "price": 28,
+    "compareAt": 0,
+    "image": "./assets/products/tee-white.jpg",
+    "imageAlt": "Studio product shot of a boxy tee on an off-white background",
+    "description": "Heavyweight cotton tee with a straight hem and slightly dropped shoulder.",
+    "tags": [
+      "tee",
+      "cotton",
+      "basic"
+    ],
+    "variants": [
+      {
+        "id": "boxy-tee-white-s",
+        "title": "White / S",
+        "price": 28,
+        "available": true
+      },
+      {
+        "id": "boxy-tee-white-m",
+        "title": "White / M",
+        "price": 28,
+        "available": true
+      },
+      {
+        "id": "boxy-tee-black-l",
+        "title": "Black / L",
+        "price": 28,
+        "available": true
+      }
+    ],
+    "imagesByColor": {
+      "White": "./assets/products/tee-white.jpg",
+      "Black": "./assets/products/tee-black.jpg"
+    }
+  },
+  {
+    "handle": "pullover-hoodie",
+    "title": "Pullover Hoodie",
+    "category": "Outerwear",
+    "department": "mens",
+    "colors": [
+      "Black",
+      "Heather Grey"
+    ],
+    "price": 68,
+    "compareAt": 0,
+    "image": "./assets/products/hoodie-black.jpg",
+    "imageAlt": "Studio product shot of a pullover hoodie on an off-white background",
+    "description": "Midweight fleece hoodie with a front pouch pocket and soft rib cuffs.",
+    "tags": [
+      "hoodie",
+      "fleece",
+      "layer"
+    ],
+    "variants": [
+      {
+        "id": "pullover-hoodie-black-s",
+        "title": "Black / S",
+        "price": 68,
+        "available": true
+      },
+      {
+        "id": "pullover-hoodie-black-m",
+        "title": "Black / M",
+        "price": 68,
+        "available": true
+      },
+      {
+        "id": "pullover-hoodie-grey-l",
+        "title": "Heather Grey / L",
+        "price": 68,
+        "available": true
+      }
+    ],
+    "imagesByColor": {
+      "Black": "./assets/products/hoodie-black.jpg",
+      "Heather Grey": "./assets/products/hoodie-grey.jpg"
+    }
+  },
+  {
+    "handle": "longsleeve-tee",
+    "title": "Long Sleeve Tee",
+    "category": "Tops",
+    "department": "mens",
+    "colors": [
+      "White",
+      "Navy"
+    ],
+    "price": 34,
+    "compareAt": 0,
+    "image": "./assets/products/longsleeve-white.jpg",
+    "imageAlt": "Studio product shot of a long sleeve tee on an off-white background",
+    "description": "Clean long sleeve tee with a rib neck and a relaxed fit.",
+    "tags": [
+      "long sleeve",
+      "tee",
+      "essential"
+    ],
+    "variants": [
+      {
+        "id": "longsleeve-tee-white-s",
+        "title": "White / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": "longsleeve-tee-white-m",
+        "title": "White / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": "longsleeve-tee-navy-l",
+        "title": "Navy / L",
+        "price": 34,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "coach-jacket",
+    "title": "Coach Jacket",
+    "category": "Outerwear",
+    "department": "mens",
+    "colors": [
+      "Olive",
+      "Black"
+    ],
+    "price": 118,
+    "compareAt": 148,
+    "image": "./assets/products/overshirt-olive.jpg",
+    "imageAlt": "Studio product shot of a lightweight jacket on an off-white background",
+    "description": "Lightweight jacket with snap front, simple collar, and a clean finish.",
+    "tags": [
+      "jacket",
+      "layer",
+      "snap"
+    ],
+    "variants": [
+      {
+        "id": "coach-jacket-olive-s",
+        "title": "Olive / S",
+        "price": 118,
+        "available": true
+      },
+      {
+        "id": "coach-jacket-olive-m",
+        "title": "Olive / M",
+        "price": 118,
+        "available": true
+      },
+      {
+        "id": "coach-jacket-black-l",
+        "title": "Black / L",
+        "price": 118,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "work-chino",
+    "title": "Work Chino",
+    "category": "Bottoms",
+    "department": "mens",
+    "colors": [
+      "Khaki",
+      "Navy"
+    ],
+    "price": 88,
+    "compareAt": 0,
+    "image": "./assets/products/pants-khaki.jpg",
+    "imageAlt": "Studio product shot of chinos on an off-white background",
+    "description": "Straight-leg chino with a mid rise and a clean hem.",
+    "tags": [
+      "pants",
+      "chino",
+      "work"
+    ],
+    "variants": [
+      {
+        "id": "work-chino-khaki-30",
+        "title": "Khaki / 30",
+        "price": 88,
+        "available": true
+      },
+      {
+        "id": "work-chino-khaki-32",
+        "title": "Khaki / 32",
+        "price": 88,
+        "available": true
+      },
+      {
+        "id": "work-chino-navy-34",
+        "title": "Navy / 34",
+        "price": 88,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "nylon-short",
+    "title": "Nylon Short",
+    "category": "Bottoms",
+    "department": "mens",
+    "colors": [
+      "Black",
+      "Charcoal"
+    ],
+    "price": 52,
+    "compareAt": 68,
+    "image": "./assets/products/shorts-black.jpg",
+    "imageAlt": "Studio product shot of shorts on an off-white background",
+    "description": "Light nylon short with an elastic waist and a simple, clean silhouette.",
+    "tags": [
+      "shorts",
+      "nylon",
+      "summer"
+    ],
+    "variants": [
+      {
+        "id": "nylon-short-black-s",
+        "title": "Black / S",
+        "price": 52,
+        "available": true
+      },
+      {
+        "id": "nylon-short-black-m",
+        "title": "Black / M",
+        "price": 52,
+        "available": true
+      },
+      {
+        "id": "nylon-short-charcoal-l",
+        "title": "Charcoal / L",
+        "price": 52,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "cropped-hoodie",
+    "title": "Cropped Hoodie",
+    "category": "Outerwear",
+    "department": "womens",
+    "colors": [
+      "Heather Grey",
+      "Black"
+    ],
+    "price": 64,
+    "compareAt": 0,
+    "image": "./assets/products/hoodie-grey.jpg",
+    "imageAlt": "Studio product shot of a cropped hoodie on an off-white background",
+    "description": "Cropped fleece hoodie with a roomy hood and soft rib trim.",
+    "tags": [
+      "hoodie",
+      "crop",
+      "fleece"
+    ],
+    "variants": [
+      {
+        "id": "cropped-hoodie-grey-xs",
+        "title": "Heather Grey / XS",
+        "price": 64,
+        "available": true
+      },
+      {
+        "id": "cropped-hoodie-grey-s",
+        "title": "Heather Grey / S",
+        "price": 64,
+        "available": true
+      },
+      {
+        "id": "cropped-hoodie-black-m",
+        "title": "Black / M",
+        "price": 64,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "baby-tee",
+    "title": "Baby Tee",
+    "category": "Tops",
+    "department": "womens",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "price": 26,
+    "compareAt": 0,
+    "image": "./assets/products/tee-black.jpg",
+    "imageAlt": "Studio product shot of a tee on an off-white background",
+    "description": "Fitted tee with a short body length and a soft hand feel.",
+    "tags": [
+      "tee",
+      "fitted",
+      "basic"
+    ],
+    "variants": [
+      {
+        "id": "baby-tee-black-xs",
+        "title": "Black / XS",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": "baby-tee-black-s",
+        "title": "Black / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": "baby-tee-white-m",
+        "title": "White / M",
+        "price": 26,
+        "available": true
+      }
+    ],
+    "imagesByColor": {
+      "Black": "./assets/products/tee-black.jpg",
+      "White": "./assets/products/tee-white.jpg"
+    }
+  },
+  {
+    "handle": "rib-tank",
+    "title": "Rib Tank",
+    "category": "Tops",
+    "department": "womens",
+    "colors": [
+      "Cream",
+      "Black"
+    ],
+    "price": 30,
+    "compareAt": 0,
+    "image": "./assets/products/tank-cream.jpg",
+    "imageAlt": "Studio product shot of a rib tank on an off-white background",
+    "description": "Ribbed tank with a clean neckline and a close fit.",
+    "tags": [
+      "tank",
+      "rib",
+      "layer"
+    ],
+    "variants": [
+      {
+        "id": "rib-tank-cream-xs",
+        "title": "Cream / XS",
+        "price": 30,
+        "available": true
+      },
+      {
+        "id": "rib-tank-cream-s",
+        "title": "Cream / S",
+        "price": 30,
+        "available": true
+      },
+      {
+        "id": "rib-tank-black-m",
+        "title": "Black / M",
+        "price": 30,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "wide-trouser",
+    "title": "Wide Trouser",
+    "category": "Bottoms",
+    "department": "womens",
+    "colors": [
+      "Navy",
+      "Stone"
+    ],
+    "price": 108,
+    "compareAt": 0,
+    "image": "./assets/products/trouser-navy.jpg",
+    "imageAlt": "Studio product shot of trousers on an off-white background",
+    "description": "Wide-leg trouser with a smooth drape and a pressed front.",
+    "tags": [
+      "trouser",
+      "wide leg",
+      "tailored"
+    ],
+    "variants": [
+      {
+        "id": "wide-trouser-navy-0",
+        "title": "Navy / 0",
+        "price": 108,
+        "available": true
+      },
+      {
+        "id": "wide-trouser-navy-2",
+        "title": "Navy / 2",
+        "price": 108,
+        "available": true
+      },
+      {
+        "id": "wide-trouser-stone-4",
+        "title": "Stone / 4",
+        "price": 108,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "canvas-tote",
+    "title": "Canvas Tote",
+    "category": "Accessories",
+    "department": "else",
+    "colors": [
+      "Natural",
+      "Black"
+    ],
+    "price": 44,
+    "compareAt": 0,
+    "image": "./assets/products/tote-natural.jpg",
+    "imageAlt": "Studio product shot of a canvas tote on an off-white background",
+    "description": "Heavy canvas tote with reinforced straps and an interior pocket.",
+    "tags": [
+      "tote",
+      "bag",
+      "canvas"
+    ],
+    "variants": [
+      {
+        "id": "canvas-tote-natural",
+        "title": "Natural",
+        "price": 44,
+        "available": true
+      },
+      {
+        "id": "canvas-tote-black",
+        "title": "Black",
+        "price": 44,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "rib-beanie",
+    "title": "Rib Beanie",
+    "category": "Accessories",
+    "department": "else",
+    "colors": [
+      "Charcoal",
+      "Olive"
+    ],
+    "price": 26,
+    "compareAt": 0,
+    "image": "./assets/products/beanie-charcoal.jpg",
+    "imageAlt": "Studio product shot of a beanie on an off-white background",
+    "description": "Rib knit beanie with a fold-over cuff and a soft yarn feel.",
+    "tags": [
+      "beanie",
+      "knit",
+      "winter"
+    ],
+    "variants": [
+      {
+        "id": "rib-beanie-charcoal",
+        "title": "Charcoal",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": "rib-beanie-olive",
+        "title": "Olive",
+        "price": 26,
+        "available": true
+      }
+    ]
+  },
+  {
+    "handle": "baseball-cap",
+    "title": "Baseball Cap",
+    "category": "Accessories",
+    "department": "else",
+    "colors": [
+      "Black",
+      "Navy"
+    ],
+    "price": 32,
+    "compareAt": 0,
+    "image": "./assets/products/cap-black.jpg",
+    "imageAlt": "Studio product shot of a baseball cap on an off-white background",
+    "description": "Six-panel cap with an adjustable strap and a low crown.",
+    "tags": [
+      "cap",
+      "hat",
+      "everyday"
+    ],
+    "variants": [
+      {
+        "id": "baseball-cap-black",
+        "title": "Black",
+        "price": 32,
+        "available": true
+      },
+      {
+        "id": "baseball-cap-navy",
+        "title": "Navy",
+        "price": 32,
+        "available": true
+      }
+    ]
+  }
+]

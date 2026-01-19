@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="siteHeader">
+    <button class="menuBtn" type="button" aria-expanded="false" aria-controls="navDrawer">
+      <span class="menuBar"></span>
+      <span class="menuBar"></span>
+      <span class="menuBar"></span>
+      <span class="srOnly">Open menu</span>
+    </button>
+    <nav class="nav navLeft" aria-label="Primary">
+      <a href="./shop.html?dept=mens" data-dept="mens">Men</a>
+      <a href="./shop.html?dept=womens" data-dept="womens">Women</a>
+      <a href="./shop.html?dept=else" data-dept="else">Objects</a>
+      <a href="./shop.html?dept=sale" data-dept="sale">Sale</a>
+    </nav>
+    <a class="brand" href="./index.html">Micro Store</a>
+    <nav class="nav navRight" aria-label="Secondary">
+      <a href="./shop.html#filters">Search</a>
+      <a href="./cart.html">Bag (<span id="cartCount" class="pill" aria-label="cart item count">0</span>)</a>
+    </nav>
+  </header>
+  <div id="navDrawer" class="navDrawer" hidden>
+    <div class="navDrawerInner">
+      <a href="./shop.html?dept=mens">New drops</a>
+      <a href="./shop.html?dept=womens">Editors' picks</a>
+      <a href="./shop.html?dept=else">Objects</a>
+      <a href="./index.html">Studio journal</a>
+      <a href="./index.html">Stores</a>
+      <a href="./index.html">Support</a>
+    </div>
+  </div>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <h1>Seasonal edit, pared back.</h1>
+      <p class="muted">A minimal storefront for browsing, filtering, and demo checkout.</p>
+      <div class="heroRow">
+        <a class="btn" href="./shop.html?dept=mens">Open men</a>
+        <a class="btn btnGhost" href="./shop.html?dept=womens">Open women</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sectionTop">
+        <h2 class="h2">Featured</h2>
+        <a class="link" href="./shop.html">View all</a>
+      </div>
+      <div id="featured" class="grid" aria-label="Featured products"></div>
+      <p id="featuredStatus" class="muted" aria-live="polite"></p>
+    </section>
+
+    <section class="section">
+      <h2 class="h2">Included</h2>
+      <ul class="bullets">
+        <li>Search, filters, sorting</li>
+        <li>Product detail page with variants</li>
+        <li>Persistent cart (localStorage)</li>
+        <li>Checkout form validation</li>
+        <li>Accessible UI basics (labels, focus, live regions)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footerInner">
+      <span class="muted">Demo checkout only. No payments collected.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+  <script type="module" src="./js/home.js"></script>
+</body>
+</html>
